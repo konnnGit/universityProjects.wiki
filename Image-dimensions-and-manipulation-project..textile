@@ -1,4 +1,4 @@
-function dirLoop(){ 		
+<pre><code>function dirLoop(){ 		
 	 	 count=0	
 		for filename in /*.jpg; do
 			if [  -e $filename ];then							
@@ -18,4 +18,4 @@ function dirLoop(){
  	    fi
  	done
  	#return $count
-	}
+	}</code></pre>
