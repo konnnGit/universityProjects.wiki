@@ -1,7 +1,8 @@
-Welcome to the universityProjects wiki!
+Welcome to the imageManipulation wiki!
 
 
 About the "imageManipulation" the code is in bash : 
+
 `#!/bin/bash
 	 function dirLoop(){ 		
 	 	 count=0	
