@@ -3,13 +3,13 @@ Welcome to the imageManipulation wiki!
 
 About the "imageManipulation" the code is in bash : 
 
-`#!/bin/bash
+` #!/bin/bash
 	 function dirLoop(){ 		
 	 	 count=0	
 		for filename in $1/*.jpg; do
 			if [  -e $filename ];then							
 		count=$(($count+1))
- 		width=$(magick identify  -format  "%w"  $filename)
+ 		width=$(identify  -format  "%w"  $filename)
  		height=$(identify  -format  "%h"  $filename)
  		#echo filename $filename :
  		#echo the width is $width
