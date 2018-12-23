@@ -21,8 +21,8 @@
  	done
  	#return $count
 	}
-
-	directory=$1 #1st argmnt
+`
+`	directory=$1 #1st argmnt
 	referenceDimention=$2 #2nd argmnt
 		if   [ -z $directory  ]; then 
  			echo you forgot the 1st argument, exiting...
